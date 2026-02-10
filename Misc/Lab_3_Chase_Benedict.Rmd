@@ -1,0 +1,34 @@
+---
+title: "Lab 3"
+author: "Chase Benedict"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Task 1
+
+When running the check I get 0 errors, warnings, and notes. However I do get an unrelated error that does not seem to affect my package.
+
+   ERROR: Unknown command "TMPDIR=C:/Users/chase/AppData/Local/Temp/RtmpIn0cig/file6e882dd70c8". Did you mean command "create"?
+   Warning message:
+   In system2("quarto", "-V", stdout = TRUE, env = paste0("TMPDIR=",  :
+     running command '"quarto" TMPDIR=C:/Users/chase/AppData/Local/Temp/RtmpIn0cig/file6e882dd70c8 -V' had status 1
+ R CMD check results  MATH47
+Duration: 7.9s
+
+0 errors ✔ | 0 warnings ✔ | 0 notes ✔
+
+R CMD check succeeded
+
+
+# Task 2
+
+![](Task_2.png)
+
+# Task 3
+
+![](Task_3.png)
