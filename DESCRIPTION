@@ -11,3 +11,13 @@ LazyData: true
 RoxygenNote: 7.3.3
 URL: https://github.com/chasebenedict1/MATH4753GChaseBenedictLab3
 BugReports: https://github.com/chasebenedict1/MATH4753GChaseBenedictLab3/issues
+Imports:
+  ggplot2,
+  rlang,
+  dplyr
+Depends: 
+    R (>= 4.1)
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr

@@ -1,0 +1,81 @@
+---
+title: "Lab3"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Lab3}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+
+## Task 1
+
+When running the check I get 0 errors, warnings, and notes. However I do get an unrelated error that does not seem to affect my package.
+
+   ERROR: Unknown command "TMPDIR=C:/Users/chase/AppData/Local/Temp/RtmpIn0cig/file6e882dd70c8". Did you mean command "create"?
+   Warning message:
+   In system2("quarto", "-V", stdout = TRUE, env = paste0("TMPDIR=",  :
+     running command '"quarto" TMPDIR=C:/Users/chase/AppData/Local/Temp/RtmpIn0cig/file6e882dd70c8 -V' had status 1
+ R CMD check results  MATH47
+Duration: 7.9s
+
+0 errors ✔ | 0 warnings ✔ | 0 notes ✔
+
+R CMD check succeeded
+
+
+# Task 2
+
+![](../Misc/Task_2.png)
+
+# Task 3
+
+![](../Misc/Task_3.png)
+
+# Task 4
+
+Very similar output as earlier.
+
+   ERROR: Unknown command "TMPDIR=C:/Users/chase/AppData/Local/Temp/RtmpgJ90Ex/file3b1430be19d4". Did you mean command "create"?
+   Warning message:
+   In system2("quarto", "-V", stdout = TRUE, env = paste0("TMPDIR=",  :
+     running command '"quarto" TMPDIR=C:/Users/chase/AppData/Local/Temp/RtmpgJ90Ex/file3b1430be19d4 -V' had status 1
+── R CMD check results ───────────── MATH4753GChaseBenedictLab3 0.1.0 ────
+Duration: 39.2s
+
+0 errors ✔ | 0 warnings ✔ | 0 notes ✔
+
+R CMD check succeeded
+
+
+# Task 5
+
+```{r setup}
+
+MATH4753GChaseBenedictLab3::ggmytable(MATH4753GChaseBenedictLab3::ddt,"SPECIES","RIVER", "LENGTH")
+
+```
+# Task 6
+
+   ERROR: Unknown command "TMPDIR=C:/Users/chase/AppData/Local/Temp/Rtmp8WMYER/file74a4703c6000". Did you mean command "create"?
+   Warning message:
+   In system2("quarto", "-V", stdout = TRUE, env = paste0("TMPDIR=",  :
+     running command '"quarto" TMPDIR=C:/Users/chase/AppData/Local/Temp/Rtmp8WMYER/file74a4703c6000 -V' had status 1
+── R CMD check results ───────────── MATH4753GChaseBenedictLab3 0.1.0 ────
+Duration: 32.5s
+
+0 errors ✔ | 0 warnings ✔ | 0 notes ✔
+
+R CMD check succeeded
+
+
+# Task 7
+
+ Completed
